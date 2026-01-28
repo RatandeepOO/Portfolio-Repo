@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratandeep Arora - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            background-color: var(--primary-color);
+            color: white;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .landing-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .title {
+            font-size: 5rem;
+            font-weight: 700;
+            margin: 0;
+            opacity: 0;
+            animation: fadeUp 1.2s ease-out forwards 0.5s;
+            background: linear-gradient(to right, #fff, #cbd5e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Pop */
+        }
+
+        .subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-top: 1rem;
+            opacity: 0;
+            letter-spacing: 3px;
+            color: rgba(255,255,255,0.9);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5); /* Pop */
+            animation: fadeUp 1.2s ease-out forwards 1s;
+        }
+
+        .btn-enter {
+            margin-top: 3.5rem;
+            padding: 1rem 3.5rem;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.1); /* Semi-transparent fill */
+            backdrop-filter: blur(10px);
+            color: white;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            opacity: 0;
+            animation: fadeUp 1.2s ease-out forwards 1.5s;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-enter:hover {
+            background: white;
+            color: var(--primary-color);
+            box-shadow: 0 0 30px rgba(255,255,255,0.4);
+            transform: scale(1.05) translateY(-2px);
+            border-color: white;
+        }
+
+        /* Abstract Background */
+        .bg-mesh {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            opacity: 0.3; /* Subtle to let text pop */
+            background: radial-gradient(circle at 80% 20%, #b45309 0%, transparent 40%),
+                        radial-gradient(circle at 20% 80%, #1e293b 0%, transparent 40%);
+            filter: blur(80px);
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .title { font-size: 3rem; }
+            .subtitle { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-mesh"></div>
+
+    <div class="landing-container">
+        <h1 class="title">Ratandeep Arora</h1>
+        <p class="subtitle">PYTHON DEVELOPER & AI ENTHUSIAST</p>
+        <a href="index.html" class="btn-enter">Enter Portfolio</a>
+    </div>
+
+</body>
+</html>

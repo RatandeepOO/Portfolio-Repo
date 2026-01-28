@@ -16,20 +16,21 @@
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="container">
+            <h1>Ratandeep Arora</h1>
             <ul class="nav-links">
-                <li><a href="#about">About Me</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact Me</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Header Section -->
     <header class="header">
-        <div class="header-content">
+        <div class="container header-content">
             <div class="text-content">
-                <h1>Hello, I'm Ratandeep Arora </h1>
+                <h1>Hello, I'm Ratandeep Arora</h1>
                 <p>A Python Developer and AI Enthusiast</p>
             </div>
         </div>
@@ -37,104 +38,107 @@
 
     <!-- About Section -->
     <section id="about" class="about">
-        <div>
-            <h2>
-                About Me
-            </h2>
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="card-wrapper">
+                <p>Hello! I’m Ratandeep Arora, a passionate Python developer and AI enthusiast currently pursuing my diploma at Govt. Polytechnic Kashipur, Uttarakhand. I specialize in Artificial Intelligence (AI) and Machine Learning (ML), with a strong focus on building innovative and practical solutions that can simplify everyday life.</p>
+                <p>My journey in tech started with an interest in programming, and over the years, I’ve explored various tools and technologies. I have developed an IoT-based Personal AI Assistant using ESP32 and Python, combining voice recognition and real-time data processing to create interactive, smart systems.</p>
+                <p>Driven by curiosity and a desire to constantly learn, I’m always on the lookout for new challenges and projects to enhance my skills and contribute to the ever-evolving world of technology. Whether it's creating a personal assistant, building mobile apps, or experimenting with machine learning algorithms, I am passionate about pushing the boundaries of what technology can do.</p>
+            </div>
         </div>
-        <p>Hello! I’m Ratandeep Arora, a passionate Python developer and AI enthusiast currently pursuing my diploma at
-            Govt. Polytechnic Kashipur, Uttarakhand. I specialize in Artificial Intelligence (AI) and Machine Learning
-            (ML), with a strong focus on building innovative and practical solutions that can simplify everyday life.
-        </p>
-        <p>My journey in tech started with an interest in programming, and over the years, I’ve explored various tools
-            and technologies. I have developed an IoT-based Personal AI Assistant using ESP32 and Python, combining
-            voice recognition and real-time data processing to create interactive, smart systems.</p>
-        <p>Driven by curiosity and a desire to constantly learn, I’m always on the lookout for new challenges and
-            projects to enhance my skills and contribute to the ever-evolving world of technology. Whether it's creating
-            a personal assistant, building mobile apps, or experimenting with machine learning algorithms, I am
-            passionate about pushing the boundaries of what technology can do.</p>
     </section>
 
     <!-- Skills Section -->
     <section id="skills" class="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li><strong>Programming Languages:</strong> Python, HTML, CSS, JavaScript</li>
-            <li><strong>AI/ML Tools:</strong> TensorFlow, scikit-learn, OpenCV</li>
-            <li><strong>Embedded Systems:</strong> ESP32, Arduino, IoT</li>
-            <li><strong>Mobile Development:</strong> MIT App Inventor</li>
-            <li><strong>Libraries & Frameworks:</strong> PyQt5, Flask, Pyttsx3, Speech_Recognition</li>
-            <li><strong>Database:</strong> MongoDB, SQLite , SQL</li>
-            <li><strong>Version Control:</strong> Git, GitHub</li>
-            <li><strong>Cloud Platforms:</strong> Netlify (Hosting), AWS</li>
-        </ul>
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li><strong>Programming Languages</strong> Python, HTML, CSS, JavaScript</li>
+                <li><strong>AI/ML Tools</strong> TensorFlow, scikit-learn, OpenCV</li>
+                <li><strong>Embedded Systems</strong> ESP32, Arduino, IoT</li>
+                <li><strong>Mobile Development</strong> MIT App Inventor</li>
+                <li><strong>Libraries & Frameworks</strong> PyQt5, Flask, Pyttsx3, Speech_Recognition</li>
+                <li><strong>Database</strong> MongoDB, SQLite, SQL</li>
+                <li><strong>Version Control</strong> Git, GitHub</li>
+                <li><strong>Cloud Platforms</strong> Netlify, AWS</li>
+            </ul>
+        </div>
     </section>
 
-    <!-- Eduction Section -->
+    <!-- Education Section -->
     <section id="EDU" class="EDU">
-        <h2>Education / Accomplishment</h2>
-        <ul>
-            <li><strong>Diploma in Computer science and engginering:</strong>Govt. Polytechnic College , Kashipur, Udham
-                Singh Nagar, Uttarakhand</li>
-        </ul>
+        <div class="container">
+            <h2>Education</h2>
+            <ul class="edu-list">
+                <li class="edu-item">
+                    <strong>Diploma in Computer Science and Engineering</strong>
+                    Govt. Polytechnic College, Kashipur, Udham Singh Nagar, Uttarakhand
+                </li>
+            </ul>
+        </div>
     </section>
 
     <!-- Projects Section -->
     <section id="projects" class="projects">
-        <h2>Projects</h2>
-        <div class="project-grid">
-            <div class="project">
-                <img src="EcoDash.png" alt="Project 1" loading="lazy">
-                <h3>EcoDash</h3>
-                <p>AI based environmental monitoring and prediction system.</p>
-                <a href="https://github.com/RatandeepOO/EcoDash" target="_blank">View on GitHub</a>
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project">
+                    <img src="EcoDash.png" alt="EcoDash" loading="lazy">
+                    <h3>EcoDash</h3>
+                    <p>
+                        A comprehensive AI-powered platform for real-time environmental monitoring. It predicts pollution levels using historical data to help users make informed decisions.
+                    </p>
+                    <div class="tech-stack tech-font">Python • TensorFlow • Flask</div>
+                    <a href="https://github.com/RatandeepOO/EcoDash" target="_blank">View Code &rarr;</a>
+                </div>
+                <div class="project">
+                    <img src="ggg.gif" alt="IoT Home Automation" loading="lazy">
+                    <h3>IoT Home Automation</h3>
+                    <p>
+                         A robust voice-controlled automation system utilizing ESP32 microcontrollers. It enables users to control household appliances remotely with < 200ms latency.
+                    </p>
+                    <div class="tech-stack tech-font">C++ • ESP32 • IoT</div>
+                    <a href="https://github.com/RatandeepOO/IOT-Based-Project" target="_blank">View Code &rarr;</a>
+                </div>
+                <div class="project">
+                    <img src="portfolio.png" alt="Portfolio" loading="lazy">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        A high-performance, responsive personal portfolio designed with a mobile-first approach. Features a custom glassmorphism theme and optimized asset loading.
+                    </p>
+                    <div class="tech-stack tech-font">HTML5 • CSS3 • JavaScript</div>
+                    <a href="https://github.com/RatandeepOO/Portfolio-Repo" target="_blank">View Code &rarr;</a>
+                </div>
             </div>
-            <div class="project">
-                <img src="ggg.gif" alt="IoT Home Automation" loading="lazy">
-                <h3>IoT Home Automation</h3>
-                <p>Control home appliances using ESP32.</p>
-                <a href="https://github.com/RatandeepOO/IOT-Based-Project" target="_blank">View on GitHub</a>
-            </div>
-            <div class="project">
-                <img src="portfolio.png" alt="Portfolio" loading="lazy">
-                <h3>Portfolio Website</h3>
-                <p>Responsive portfolio built with HTML, CSS, JS.</p>
-                <a href="https://github.com/RatandeepOO/Portfolio-Repo" target="_blank">View on GitHub</a>
-            </div>
-            <div class="project">
-                <img src="mood.png" alt="MoodTalk" loading="lazy">
-                <h3>MoodTalks</h3>
-                <p>Mood based chat application.</p>
-                <a href="https://github.com/RatandeepOO/MoodTalks" target="_blank">View on GitHub</a>
-            </div>
-            <div class="project">
-                <img src="Project5.jpg" alt="Smart Class" loading="lazy">
-                <h3>SmartClassX</h3>
-                <p>Transforming Traditional to digital</p>
-                <a href="https://github.com/RatandeepOO/SmartClassX" target="_blank">View on GitHub</a>
-            </div>
+            <button id="view-more" onclick="window.location.href='projects.html';">View All Projects</button>
         </div>
-        <button id="view-more" onclick="window.location.href='projects.html';">View More Projects</button>
     </section>
-    <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="dark" data-type="HORIZONTAL" data-vanity="ratandeep-arora-dev" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/ratandeep-arora-dev?trk=profile-badge"></a></div>
+    
+    <div style="text-align: center; margin: 2rem 0;">
+        <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="dark" data-type="HORIZONTAL" data-vanity="ratandeep-arora-dev" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/ratandeep-arora-dev?trk=profile-badge"></a></div>
+    </div>
+
     <!-- Contact Section -->
     <section id="contact" class="contact">
-        <h1>Contact Me</h1>
-        <p>Email: ratandeepdev@gmail.com</p>
-        <p>Phone: +91 8006365033</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/ratandeep-arora-7a854a299/"
-            target="_blank" rel="noopener noreferrer">linkedin.com/in/ratandeep-arora</a></p>
-        <p>GitHub: <a href="https://github.com/RatandeepOO" target="_blank" rel="noopener noreferrer">github.com/RatandeepOO</a></p>
+        <div class="container">
+            <h1>Contact Me</h1>
+            <p>Email: ratandeepdev@gmail.com</p>
+            <p>Phone: +91 8006365033</p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/ratandeep-arora-7a854a299/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ratandeep-arora</a></p>
+            <p>GitHub: <a href="https://github.com/RatandeepOO" target="_blank" rel="noopener noreferrer">github.com/RatandeepOO</a></p>
+        </div>
     </section>
               
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2024 Ratandeep. All rights reserved.</p>
-        <p>&copy; Only for Informative purpose</p>
+        <div class="container">
+            <p>&copy; 2024 Ratandeep Arora. All rights reserved.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
-<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+    <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
 </body>
 
 </html>

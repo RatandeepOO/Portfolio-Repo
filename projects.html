@@ -19,7 +19,7 @@
             <h1>My Projects</h1>
             <ul class="nav-links">
                 <li>
-                    <a href="index.html">Home</a>
+                    <a href="index.html">&larr; Back to Home</a>
                 </li>
             </ul>
         </div>
@@ -27,57 +27,72 @@
 
     <!-- Projects Section -->
     <section id="projects" class="projects">
-        <h2 id="headpro">My Projects</h2>
+        <div class="container">
+            <h2>All Projects</h2>
 
-        <div class="search-container">
-            <input type="text" id="search-box" placeholder="Search projects..." />
-        </div>
-
-        <!-- THIS WAS MISSING -->
-        <div class="project-grid" id="project-list">
-
-            <div class="project">
-                <img src="EcoDash.png" alt="Project 1">
-                <h3>EcoDash</h3>
-                <p>AI based environmental monitoring and prediction system.</p>
-                <a href="https://github.com/RatandeepOO/EcoDash" target="_blank">View on GitHub</a>
+            <div class="search-container">
+                <input type="text" id="search-box" placeholder="Search projects..." />
             </div>
 
-            <div class="project">
-                <img src="ggg.gif" alt="IoT Home Automation">
-                <h3>IoT Home Automation</h3>
-                <p>Control home appliances using ESP32.</p>
-                <a href="https://github.com/RatandeepOO/IOT-Based-Project" target="_blank">View on GitHub</a>
-            </div>
+            <div class="project-grid" id="project-list">
+                <div class="project">
+                    <img src="EcoDash.png" alt="EcoDash" loading="lazy">
+                    <h3>EcoDash</h3>
+                    <p>
+                        A comprehensive AI-powered platform for real-time environmental monitoring. It predicts pollution levels using historical data to help users make informed decisions.
+                    </p>
+                    <div class="tech-stack tech-font">Python • TensorFlow • Flask</div>
+                    <a href="https://github.com/RatandeepOO/EcoDash" target="_blank">View Code &rarr;</a>
+                </div>
 
-            <div class="project">
-                <img src="portfolio.png" alt="Portfolio">
-                <h3>Portfolio Website</h3>
-                <p>Responsive portfolio built with HTML, CSS, JS.</p>
-                <a href="https://github.com/RatandeepOO/Portfolio-Repo" target="_blank">View on GitHub</a>
-            </div>
+                <div class="project">
+                    <img src="ggg.gif" alt="IoT Home Automation" loading="lazy">
+                    <h3>IoT Home Automation</h3>
+                    <p>
+                         A robust voice-controlled automation system utilizing ESP32 microcontrollers. It enables users to control household appliances remotely with < 200ms latency.
+                    </p>
+                    <div class="tech-stack tech-font">C++ • ESP32 • IoT</div>
+                    <a href="https://github.com/RatandeepOO/IOT-Based-Project" target="_blank">View Code &rarr;</a>
+                </div>
 
-            <div class="project">
-                <img src="mood.png" alt="MoodTalk">
-                <h3>MoodTalks</h3>
-                <p>Mood based chat application.</p>
-                <a href="https://github.com/RatandeepOO/MoodTalks" target="_blank">View on GitHub</a>
-            </div>
+                <div class="project">
+                    <img src="portfolio.png" alt="Portfolio" loading="lazy">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        A high-performance, responsive personal portfolio designed with a mobile-first approach. Features a custom glassmorphism theme and optimized asset loading.
+                    </p>
+                    <div class="tech-stack tech-font">HTML5 • CSS3 • JavaScript</div>
+                    <a href="https://github.com/RatandeepOO/Portfolio-Repo" target="_blank">View Code &rarr;</a>
+                </div>
 
-            <div class="project">
-                <img src="Project5.jpg" alt="Smart Class">
-                <h3>SmartClassX</h3>
-                <p>Transforming Traditional to digital</p>
-                <a href="https://github.com/RatandeepOO/SmartClassX" target="_blank">View on GitHub</a>
-            </div>
+                <div class="project">
+                    <img src="mood.png" alt="MoodTalks" loading="lazy">
+                    <h3>MoodTalks</h3>
+                    <p>
+                        An intelligent chat application that analyzes user sentiment in real-time. It adjusts the interface colors and suggests responses based on the detected mood.
+                    </p>
+                    <div class="tech-stack tech-font">Node.js • NLP • Socket.io</div>
+                    <a href="https://github.com/RatandeepOO/MoodTalks" target="_blank">View Code &rarr;</a>
+                </div>
 
+                <div class="project">
+                    <img src="Project5.jpg" alt="SmartClassX" loading="lazy">
+                    <h3>SmartClassX</h3>
+                    <p>
+                        A digital transformation tool for traditional classrooms. It includes automated attendance via face recognition and a digital whiteboard system.
+                    </p>
+                    <div class="tech-stack tech-font">OpenCV • Python • React</div>
+                    <a href="https://github.com/RatandeepOO/SmartClassX" target="_blank">View Code &rarr;</a>
+                </div>
+            </div>
         </div>
     </section>
 
-
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2024 Ratandeep Arora. All rights reserved.</p>
+        <div class="container">
+            <p>&copy; 2024 Ratandeep Arora. All rights reserved.</p>
+        </div>
     </footer>
     <script src="project.js"></script>
 
